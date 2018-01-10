@@ -9,8 +9,8 @@ I will update this doc as I hear bot ideas from other classmates.
 
 ## Bot Ideas
 
-1. Bot to get likes on an Instagram post
-2. Bot to crawl Instagram to find giveaways and automatically enter them
+1. Bot to automatically enter contents every day such as the current "Super Bowl Tickets for Life Sweepstakes" (it has a 1 x daily per person limit)
+2. Bot to crawl Instagram to find giveaways and automatically enter them by tagging friends in comments
 3. Arbitrage bot to crawl Ebay and purchase items under a certain threshold and then resell them.
 
 
