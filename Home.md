@@ -9,7 +9,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ## Proposed Projects
 
 ### Instructions
-
 1. Create a new page from the wiki menu.<sup>1</sup>
 1. Post information regarding your project.
 1. Edit this page.
@@ -24,7 +23,9 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Mobile Device Laser Tag]]                       | 0
-2   | [[Joseph's Proposal Example]]                     | 1
+2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, & iOS/Android Apps]](https://github.com/cs428TAs/cs428_w2018/wiki/Web-Bots-(LinkedIn,-Instagram,-Auction-Sniping,-etc.)-Using-Nodejs,-Headless-Chrome,-AWS,-React,-&-iOS-Android-Apps) | 1
+3   | [[Joseph's Proposal Example KEEP HERE]]           | 1
+
 
 
 Notes
