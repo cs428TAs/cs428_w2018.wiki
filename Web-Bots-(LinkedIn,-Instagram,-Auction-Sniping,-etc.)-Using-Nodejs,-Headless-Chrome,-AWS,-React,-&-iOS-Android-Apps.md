@@ -1,1 +1,0 @@
-Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, & iOS/Android Apps
