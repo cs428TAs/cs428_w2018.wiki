@@ -4,6 +4,8 @@ We could play around with some AR if we wanted. It would be cool to do this on i
 
 I found one iOS Laser Tag game on the app store. It's free to download, but costs $15 to play.
 
+![Mobile Device Laser Tag](https://eteknix-eteknixltd.netdna-ssl.com/wp-content/uploads/2017/03/father.io_-e1488820601233.jpg)
+
 ## Interested Individuals
 
 1. 
