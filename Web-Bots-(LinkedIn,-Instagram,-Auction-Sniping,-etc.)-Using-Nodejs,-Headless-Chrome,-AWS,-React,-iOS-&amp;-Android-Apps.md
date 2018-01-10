@@ -11,6 +11,7 @@ I will update this doc as I hear bot ideas from other classmates.
 
 1. Bot to get likes on an Instagram post
 2. Bot to crawl Instagram to find giveaways and automatically enter them
+3. Arbitrage bot to crawl Ebay and purchase items under a certain threshold and then resell them.
 
 
 ![LinkedIn Bot](http://joshcockrell.com/assets/connection-valet/landing.png)
