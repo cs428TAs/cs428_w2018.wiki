@@ -4,6 +4,15 @@ I have done this before with a LinkedIn bot. The bot would log in 3x per day to 
 
 The bot is scripted in nodejs. We could then have simple Web (React, Angular, basic HTML, whatever you want!), iOS, or Android frontends for users to create an account, configure the bot (for example: give LinkedIn account access), and view their stats (for example: see how many connections the bot has generated for them).
 
+I will update this doc as I hear bot ideas from other classmates.
+
+
+## Bot Ideas
+
+1. Bot to get likes on an Instagram post
+2. Bot to crawl Instagram to find giveaways and automatically enter them
+
+
 ![LinkedIn Bot](http://joshcockrell.com/assets/connection-valet/landing.png)
 
 
