@@ -23,7 +23,8 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Joseph's Proposal Example]]                     | 1
+1   | [[Mobile Device Laser Tag]]                       | 0
+2   | [[Joseph's Proposal Example]]                     | 1
 
 
 Notes
