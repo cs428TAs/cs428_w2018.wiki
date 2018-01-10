@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Mobile Device Laser Tag]]                       | 0
-2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, & iOS/Android Apps]](https://github.com/cs428TAs/cs428_w2018/wiki/Web-Bots-(LinkedIn,-Instagram,-Auction-Sniping,-etc.)-Using-Nodejs,-Headless-Chrome,-AWS,-React,-&-iOS-Android-Apps) | 1
+2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, & iOS Android Apps]] | 1
 3   | [[Joseph's Proposal Example (keep at bottom of list)]]           | 1
 
 
