@@ -26,7 +26,8 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS & Android Apps]] | 1
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 1
 4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 1
-5   | [[Joseph's Proposal Example]]           | 1
+5   | [[iMessage Like Features for Android]] | 1
+6   | [[Joseph's Proposal Example]]           | 1
 
 
 Notes
