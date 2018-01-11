@@ -1,4 +1,7 @@
-Project Overview on [Artella](https://www.artella.com/#/project/b1a2c618-f219-4530-bb40-815d0a44aaae) and here is some concept art below. The main ideas for mechanics are already mostly flushed out 
+Project Overview on [Artella](https://www.artella.com/#/project/b1a2c618-f219-4530-bb40-815d0a44aaae) and here is some concept art below. As you can see from the concept are the theme is Greek mythology. The main ideas for mechanics are already mostly flushed out but are subject to change due to time constraints.
+
+Virtual Reality twist on a tower defense game. Fully interactive desperation on a deific scale. Prepare to hop in and fight like Hell.
+DEMIGOD is a video game built for Virtual Reality from the ground up. Step into the role of a demigod and protect the gates of heaven from the powers of hell in a unique twist on 'tower defenses.'
 
 ![](https://students.cs.byu.edu/~mahlon93/DemiGod_Artwork2.jpg)
 
