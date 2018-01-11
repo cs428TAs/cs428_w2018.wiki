@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Mobile Device Laser Tag]]                       | 0
+1   | [[Mobile Device Laser Tag]]                       | 1
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS & Android Apps]] | 1
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 1
 4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 1
