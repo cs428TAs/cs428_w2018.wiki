@@ -1,0 +1,7 @@
+# Proposal
+
+The idea is to take this [game](https://hermann.is/gravity/), make it 3D, and the put it onto a VR platform.
+
+# Interested Individuals
+
+1. Brad Carter
