@@ -29,6 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[iMessage Like Features for Android]] | 1
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 1
+8   | [[VR Physics Sandbox Game]]             | 1
 
 
 Notes
