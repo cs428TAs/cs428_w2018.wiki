@@ -31,6 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Scavenger Hunt App]]                            | 2
 8   | [[VR Physics Sandbox Game]]             | 1
 9   | [[AR Scavenger Hunt iOS App]]       | 1
+10  | [[Tool to analyze changes in code metrics in a git repository]] | 1
 
 Notes
 
