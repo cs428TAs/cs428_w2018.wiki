@@ -22,15 +22,15 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Mobile Device Laser Tag]]                       | 1
+1   | [[Mobile Device Laser Tag]]                       | 2
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 2
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 1
 4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 1
 5   | [[iMessage Like Features for Android]] | 1
 6   | [[Joseph's Proposal Example]]           | 1
-7   | [[Scavenger Hunt App]]                            | 1
+7   | [[Scavenger Hunt App]]                            | 2
 8   | [[VR Physics Sandbox Game]]             | 1
-9   | [[Cooking Companion WatchOS app]]       | 1
+9   | [[AR Scavenger Hunt iOS App]]       | 1
 
 Notes
 
