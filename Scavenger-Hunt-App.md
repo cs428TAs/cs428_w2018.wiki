@@ -10,3 +10,5 @@ App functionality would be as follows:
 
 Additional features could include GPS tracking of opponents or a real-time leaderboard to increase competitive nature of game.
 
+Interested Individuals:
+1. Alexander Boswell
