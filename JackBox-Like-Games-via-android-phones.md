@@ -2,3 +2,7 @@ My idea is to create a type of party game where everyone can sign in on their ph
 
 
 Interested Individuals:  5
+
+## Similar things that already exist (for reference):
+1. JackBox Games
+2. [AirConsole](https://www.airconsole.com/)
