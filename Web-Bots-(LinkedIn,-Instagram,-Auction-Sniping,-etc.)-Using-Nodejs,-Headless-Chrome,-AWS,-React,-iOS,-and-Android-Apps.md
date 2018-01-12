@@ -13,12 +13,14 @@ I will update this doc as I hear bot ideas from other classmates.
 2. Bot to crawl Instagram to find giveaways and automatically enter them by tagging friends in comments
 3. Arbitrage bot to crawl Ebay and purchase items under a certain threshold and then resell them.
 
-
 ![LinkedIn Bot](http://joshcockrell.com/assets/connection-valet/landing.png)
 
+## Submitted By
 
+1. Josh Cockrell (Original Submitter)
+2. Brian Petersen
 
 ## Interested Individuals
 
 1. Josh Cockrell
-2. ...
+2. Brian Petersen
