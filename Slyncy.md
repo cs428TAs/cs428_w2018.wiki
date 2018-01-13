@@ -31,6 +31,6 @@ Note: we are rigid on using the technologies listed below.
 ![mock1](https://i.imgur.com/yd9Oiy7.png)
 
 ![mock2](https://i.imgur.com/HPbdSWR.png)
-![mock3](https://drive.google.com/open?id=1NVEFFWytopIV5b4-WUU33xklZJR_ggG9)
+![mock3](https://lh4.googleusercontent.com/gdLi0ysbaSHdwL1sakrQnXMtFJBluwC4Kopil_UC0mlKPrRs4smzusQ5-eF6y_UHeGIyAygVJBuWBSTYe45a=w3360-h1908-rw)
 
 
