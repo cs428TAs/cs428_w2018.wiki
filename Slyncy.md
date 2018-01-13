@@ -4,7 +4,9 @@
 
 ## Interested Individuals
 Tyler Bowers
+
 Kaden Barlow
+
 Clark Sandholtz
 
 ## Technology
