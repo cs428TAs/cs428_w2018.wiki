@@ -2,6 +2,11 @@
 # slyncy
 ### Slyncy is a multi-platform messaging app used to push text, messages, photos, and files from a browser or desktop to other devices.
 
+## Interested Individuals
+Tyler Bowers
+Kaden Barlow
+Clark Sandholtz
+
 ## Technology
 
 Note: we are rigid on using the technologies listed below.
