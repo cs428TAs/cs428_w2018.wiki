@@ -33,6 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[AR Scavenger Hunt iOS App]]       | 1
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 1
 11  | [[Slyncy]] | 3
+12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 1
 
 Notes
 
@@ -41,4 +42,3 @@ Notes
 2 Please keep the example line at the bottom of the list, update its number.
 
 3 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
-
