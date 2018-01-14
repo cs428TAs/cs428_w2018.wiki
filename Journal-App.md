@@ -1,0 +1,1 @@
+An iOS or Android app that would send out notifications every time you forget to update your journal. The journal entries can be as simple as one picture or sentence.
