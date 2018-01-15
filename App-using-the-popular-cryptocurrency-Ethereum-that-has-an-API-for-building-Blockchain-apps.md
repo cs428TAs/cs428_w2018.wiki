@@ -7,3 +7,4 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 ## Crypto Geniuses 
 
 1. Austin Gardner
+2. Santiago Verdu
