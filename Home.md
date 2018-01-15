@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[AR Scavenger Hunt iOS App]]       | 1
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 1
 11  | [[Slyncy]] | 3
-12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 1
+12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 2
 13  | [[Journal App]] | 1
 
 Notes
