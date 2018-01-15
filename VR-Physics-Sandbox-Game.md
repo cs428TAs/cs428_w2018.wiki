@@ -5,3 +5,4 @@ The idea is to take this [game](https://hermann.is/gravity/), make it 3D, and th
 # Interested Individuals
 
 1. Brad Carter
+2. Trevor Howell
