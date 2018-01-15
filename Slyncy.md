@@ -9,6 +9,8 @@ Kaden Barlow
 
 Clark Sandholtz
 
+Will Honey
+
 ## Technology
 
 Note: we are rigid on using the technologies listed below.
