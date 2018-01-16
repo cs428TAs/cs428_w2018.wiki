@@ -11,6 +11,8 @@ Clark Sandholtz
 
 Will Honey
 
+Jordan Nielson
+
 ## Technology
 
 Note: we are rigid on using the technologies listed below.
