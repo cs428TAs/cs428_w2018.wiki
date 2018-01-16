@@ -3,3 +3,7 @@ This would be a responsive web app where you create budgets to see balance proje
 I'm thinking of an angular app for the front-end and a firebase project for the back-end.
 
 Why an app like this? There are several free online solutions for _tracking_ budgets and expenses but haven't seen good ones for _projecting_ budgets. Plenty of times I've found myself wanting to know how to adjust my budget to save X amount of money for an expense. An app like this would help me estimate that more accurately.
+
+## Interested Individuals
+Gabriel Zapata
+Jordan Nielson
