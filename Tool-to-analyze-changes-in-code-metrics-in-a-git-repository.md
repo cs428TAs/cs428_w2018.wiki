@@ -4,3 +4,4 @@ Submitted by Dan Mercer
 
 ## Interested individuals
 - Dan Mercer
+- Skyler Smith
