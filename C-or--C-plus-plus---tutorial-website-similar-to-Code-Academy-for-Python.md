@@ -3,4 +3,4 @@ I propose the creation of a free coding tutorial for C and C++ similar to the tu
 ## Interested Individuals
 
 1. Garrett Hoffa
-2. 
+2. Jordan Nielson
