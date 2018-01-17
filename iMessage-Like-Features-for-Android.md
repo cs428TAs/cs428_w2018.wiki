@@ -10,3 +10,4 @@ I second a project for providing a desktop client to be able to send and receive
 ## Interested Individuals
 1. Nathan Shurtz
 2. Ji Park
+3. Taetem Simms (I use Join already!)
