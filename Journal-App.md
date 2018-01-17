@@ -19,3 +19,4 @@ Additional features may be especially helpful for those facing mood disorders or
 1. Gavin Robertson
 2. Alexander Boswell (iOS)
 3. Taetem Simms
+4. Garrett Hoffa
