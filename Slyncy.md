@@ -37,4 +37,4 @@ Note: we are rigid on using the technologies listed below.
 
 ![mock3](https://lh4.googleusercontent.com/gdLi0ysbaSHdwL1sakrQnXMtFJBluwC4Kopil_UC0mlKPrRs4smzusQ5-eF6y_UHeGIyAygVJBuWBSTYe45a=w3360-h1908-rw)
 
-## Proposal similar to: [IMessage-Like-Features-for-Android](https://github.com/cs428TAs/cs428_w2018/wiki/iMessage-Like-Features-for-Android) - perhaps these could be meeged?
+## Proposal similar to: [IMessage-Like-Features-for-Android](https://github.com/cs428TAs/cs428_w2018/wiki/iMessage-Like-Features-for-Android) - perhaps these could be merged?
