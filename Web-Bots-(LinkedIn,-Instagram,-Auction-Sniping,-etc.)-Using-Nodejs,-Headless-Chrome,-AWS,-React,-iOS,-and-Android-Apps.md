@@ -27,3 +27,4 @@ I will update this doc as I hear bot ideas from other classmates.
 3. Matt Pope
 4. Austin Gardner
 5. Michael Gardanier
+6. Ji Park
