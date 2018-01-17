@@ -7,6 +7,10 @@ Additional Journal features (per Taetem Simms' proposal in class):
      * Automatic mood calculation
      * Detection of negative/positive thoughts
           * Highlighting of positive thoughts?
+* Customizability, such as [Bullet Journal](http://bulletjournal.com) techniques
+
+#Similar Currently Available Tools:
+* [Moodcast](https://2appstudio.com/moodcast/) (Calculates mood, but appears to only use a bag of words approach)
 
 Additional features may be especially helpful for those facing mood disorders or mental health issues.
 
