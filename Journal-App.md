@@ -4,3 +4,4 @@ An iOS or Android app that would allow users to input journal entries. Users wou
 # Interested Individuals
 
 1. Gavin Robertson
+2. Alexander Boswell (iOS)
