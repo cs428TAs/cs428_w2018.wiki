@@ -10,4 +10,5 @@ Features would include:
 * Creating custom boards to play with friends
 
 Interested Individuals:
+
 Zack Magleby
