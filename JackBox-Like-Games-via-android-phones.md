@@ -10,6 +10,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 3. Jacob Carter
 4. Nick Dickson
 5. Bob McFadden
+6. Ji Park
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
