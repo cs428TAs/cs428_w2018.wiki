@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
 17  | [[JackBox Like Games via android phones]]  | 8
-18  | [[Language learning app]]  | 1
+18  | [[Language learning app]]  | 2
 19  | [[A Friendly Book Recommendation Application ]] | 1
 20  | [[Game Show Gamepack]] | 1
 
