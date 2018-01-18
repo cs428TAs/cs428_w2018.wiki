@@ -8,13 +8,14 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 ## Interested Individuals: 8
 
 1. Kevin Lew (I had the same idea but I am tagging myself on this page instead of making another wiki page)
-2. Taetem Simms 
-3. Jacob Carter
-4. Nick Dickson
-5. Bob McFadden
-6. Ji Park
-7. Brian Petersen
-8. Dan Mercer
+2. Michael Pratt
+3. Taetem Simms 
+4. Jacob Carter
+5. Nick Dickson
+6. Bob McFadden
+7. Ji Park
+8. Brian Petersen
+9. Dan Mercer
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
