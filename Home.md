@@ -34,11 +34,11 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 5
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 3
-13  | [[Journal App]] | 4
+13  | [[Journal App]] | 5
 14  | [[Budget projection web app]] | 5
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
-17  | [[JackBox Like Games via android phones]]  | 6
+17  | [[JackBox Like Games via android phones]]  | 7
 18  | [[Language learning app]]  | 1
 19  | [[A Friendly Book Recommendation Application ]] | 1
 
