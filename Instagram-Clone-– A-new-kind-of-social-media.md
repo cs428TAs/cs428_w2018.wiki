@@ -28,4 +28,4 @@ Technologies to be used:
 
 # Persons Interested
 
-- Will Honey
+- Will Honey Santiago Verdu
