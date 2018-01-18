@@ -15,4 +15,4 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
-2. [AirConsole](https://www.airconsole.com/)
+2. [AirConsole](https://www.airconsole.com/) - This has an API/platform for developing games for it, so that is an option to consider.
