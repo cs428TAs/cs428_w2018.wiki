@@ -1,4 +1,4 @@
-This project would include creating a simulation of various popular game shows, such as:
+[Game Show Gamepack]This project would include creating a simulation of various popular game shows, such as:
 * Jeopardy
 * Wheel of Fortune
 * Family Feud
