@@ -16,6 +16,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 7. Ji Park
 8. Brian Petersen
 9. Dan Mercer
+10. Zack Magleby
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
