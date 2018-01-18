@@ -3,7 +3,7 @@ My idea is to create a type of party game where everyone can sign in on their ph
 One of the games we have in mind is Fishbowl. It's a game similar to taboo and charades. A group of people divide up into teams. Everyone submits names of famous people to the server. There are 3 rounds of play where teams take turns choosing a player to give clues to get their team to guess as many people names as possible within a time limit. Round one is like Taboo, players can say anything to get their team to guess the name except the name itself. Round two players can only describe the person with one word. Round three is charades - no talking, only actions. A round is over when all of the names have been guessed between all of the teams. The winner is the team whose total score from all rounds is the highest. This game is a lot of fun and would be really easy to implement in a Jackbox style game.  
 
 
-## Interested Individuals: 7
+## Interested Individuals: 8
 
 1. Kevin Lew (I had the same idea but I am tagging myself on this page instead of making another wiki page)
 2. Taetem Simms 
@@ -12,6 +12,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 5. Bob McFadden
 6. Ji Park
 7. Brian Petersen
+8. Dan Mercer
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
