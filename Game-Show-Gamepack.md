@@ -9,6 +9,6 @@ Features would include:
 * Playing pre-written boards
 * Creating custom boards to play with friends
 
-Interested Individuals:
+## **Interested Individuals:**
 
 Zack Magleby
