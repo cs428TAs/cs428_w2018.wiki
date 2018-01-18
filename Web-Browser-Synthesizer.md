@@ -4,6 +4,10 @@ Simple oscillators can be created pretty easily, so the majority of the work wou
 
 This is also an opportunity to do innovative stuff that can be done easily in browsers, such as real time collaboration, working with APIs, etc.
 
+## Similar services already in existence
+
+- Audiotool https://www.audiotool.com
+
 ## Interested Individuals
 
 1. Brandon der Blätter
