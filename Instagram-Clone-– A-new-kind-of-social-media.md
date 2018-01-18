@@ -13,6 +13,8 @@ For a while I've been interested in making an instagram-like social media app. I
 > - Facebook segregates us into echo chambers, fragmenting our communities.
 > - YouTube autoplays the next perfect video, even if it eats into our sleep.
 
+**An interesting side note about this problem: [Facebook says they'll be taking steps to improve the positive effect of their service on users' lives](https://newsroom.fb.com/news/2018/01/news-feed-fyi-bringing-people-closer-together/), even at their expense as a company. I thought this was cool so I figured I'd make mention of it. (- Dan Mercer)**
+
 # Solution
 
 TBD! I think a good chunk of the project will be conducting research and brainstorming what a social media platform designed to improve relationships would actually look like. 
