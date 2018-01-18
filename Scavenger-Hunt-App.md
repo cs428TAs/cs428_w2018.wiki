@@ -12,3 +12,4 @@ Additional features could include GPS tracking of opponents or a real-time leade
 
 Interested Individuals:
 1. Alexander Boswell (a good amount of iOS experience)
+2. Zack Magleby
