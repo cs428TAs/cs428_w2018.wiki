@@ -30,3 +30,4 @@ I will update this doc as I hear bot ideas from other classmates.
 6. Ji Park
 7. Clark Sandholtz
 8. Felipe Centeno
+9. Patrick Mock
