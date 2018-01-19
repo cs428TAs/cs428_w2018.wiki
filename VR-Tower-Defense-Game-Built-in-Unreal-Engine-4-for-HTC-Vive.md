@@ -12,3 +12,4 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 # Interested Individuals : 5
 1. Taetem Simms
 2. Zack Magleby
+3. Matheus Pacheco
