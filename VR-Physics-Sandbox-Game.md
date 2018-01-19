@@ -9,3 +9,4 @@ The idea is to take this [game](https://hermann.is/gravity/), make it 3D, and th
 3. Taetem Simms
 4. Matheus Pacheco
 5. Brandon Twede
+6. Nick Dickson
