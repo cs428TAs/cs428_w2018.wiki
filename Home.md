@@ -29,12 +29,12 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[iMessage Like Features for Android]] | 3
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 2
-8   | [[VR Physics Sandbox Game]]             | 4
+8   | [[VR Physics Sandbox Game]]             | 5
 9   | [[AR Scavenger Hunt iOS App]]       | 1
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 5
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 4
-13  | [[Journal App]] | 5
+13  | [[Journal App]] | 6
 14  | [[Budget projection web app]] | 4
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
@@ -42,7 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Language learning app]]  | 3
 19  | [[A Friendly Book Recommendation Application ]] | 1
 20  | [[Game Show Gamepack]] | 2
-21  | [[Top Down Shooter]] | 2
+21  | [[Top Down Shooter]] | 3
 
 Notes
 
