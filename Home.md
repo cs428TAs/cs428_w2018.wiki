@@ -25,11 +25,11 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Mobile Device Laser Tag]]                       | 2
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 6
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 2
-4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 4
+4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 5
 5   | [[iMessage Like Features for Android]] | 3
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 2
-8   | [[VR Physics Sandbox Game]]             | 3
+8   | [[VR Physics Sandbox Game]]             | 4
 9   | [[AR Scavenger Hunt iOS App]]       | 1
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 5
@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
 17  | [[JackBox Like Games via android phones]]  | 8
-18  | [[Language learning app]]  | 2
+18  | [[Language learning app]]  | 3
 19  | [[A Friendly Book Recommendation Application ]] | 1
 20  | [[Game Show Gamepack]] | 1
 21  | [[Top Down Shooter]] | 1
