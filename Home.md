@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Mobile Device Laser Tag]]                       | 2
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 6
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 2
-4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 5
+4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 6
 5   | [[iMessage Like Features for Android]] | 3
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 2
