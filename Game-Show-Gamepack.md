@@ -11,4 +11,7 @@ Features would include:
 
 ## **Interested Individuals:**
 
-Zack Magleby
+- Zack Magleby
+- Dan Mercer
+
+**Note:** this could be combined with [[JackBox Like Games via android phones]]
