@@ -7,6 +7,5 @@ Why an app like this? There are several free online solutions for _tracking_ bud
 ## Interested Individuals
 Gabriel Zapata
 Jordan Nielson
-Santiago Verdu
 Will Honey
 Garrett Hoffa
