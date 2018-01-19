@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Mobile Device Laser Tag]]                       | 2
-2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 6
+2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 7
 3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 2
 4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 6
 5   | [[iMessage Like Features for Android]] | 3
@@ -34,7 +34,7 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 5
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 4
-13  | [[Journal App]] | 6
+13  | [[Journal App]] | 7
 14  | [[Budget projection web app]] | 4
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
