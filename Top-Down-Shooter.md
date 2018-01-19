@@ -13,6 +13,8 @@ We would likely use Unity, or other modern industry tools such as Unreal Engine,
 
 -Benjamin Carlisle
 
+-Zuleyka Guzman
+
 -Santiago Verdu
 
 -Brandon Twede
