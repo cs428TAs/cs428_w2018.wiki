@@ -8,3 +8,4 @@ There are many possible revenue opportunities like adding premium packages or cr
 
 ## **Interested individuals** 
 Felipe Centeno
+Matheus Pacheco
