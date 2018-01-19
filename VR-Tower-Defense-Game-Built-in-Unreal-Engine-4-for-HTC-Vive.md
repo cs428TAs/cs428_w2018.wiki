@@ -9,7 +9,8 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 
 ![](https://students.cs.byu.edu/~mahlon93/DemiGod_Minions.jpg)
 
-# Interested Individuals : 5
+# Interested Individuals : 6
 1. Taetem Simms
 2. Zack Magleby
 3. Matheus Pacheco
+4. Nick Dickson
