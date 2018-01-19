@@ -30,4 +30,4 @@ Technologies to be used:
 
 # Persons Interested
 
-- Will Honey Santiago Verdu
+- Will Honey Santiago Verdu, Becca Redd
