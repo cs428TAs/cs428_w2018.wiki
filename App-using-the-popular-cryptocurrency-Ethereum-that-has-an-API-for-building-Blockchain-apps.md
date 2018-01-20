@@ -9,7 +9,4 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 1. Austin Gardner
 2. Santiago Verdu
 3. Skyler Smith
-
-## Other interested people
-
 4. Dan Mercer
