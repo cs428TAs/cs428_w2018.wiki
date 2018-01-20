@@ -28,8 +28,8 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 8
 5   | [[iMessage Like Features for Android]] | 4
 6   | [[Joseph's Proposal Example]]           | 1
-7   | [[Scavenger Hunt App]]                            | 2
-8   | [[VR Physics Sandbox Game]]             | 6
+7   | [[Scavenger Hunt App]]                            | 4
+8   | [[VR Physics Sandbox Game]]             | 7
 9   | [[AR Scavenger Hunt iOS App]]       | 2
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 6
@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Budget projection web app]] | 5
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
-17  | [[JackBox Like Games via android phones]]  | 16
+17  | [[JackBox Like Games via android phones]]  | 17
 18  | [[Language learning app]]  | 3
 19  | [[A Friendly Book Recommendation Application ]] | 3
 20  | [[Game Show Gamepack]] | 2
