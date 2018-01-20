@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[VR Physics Sandbox Game]]             | 6
 9   | [[AR Scavenger Hunt iOS App]]       | 2
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
-11  | [[Slyncy]] | 5
+11  | [[Slyncy]] | 6
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 4
 13  | [[Journal App]] | 7
 14  | [[Budget projection web app]] | 5
