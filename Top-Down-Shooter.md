@@ -8,21 +8,14 @@ I think this would be a good project as it starts with a simple concept that has
 
 We would likely use Unity, or other modern industry tools such as Unreal Engine, or any other tools the group decides on using. 
 
-## **Interested Individuals:**
--Tyler Rasmussen
+## Interested Individuals
 
--Benjamin Carlisle
-
--Zuleyka Guzman
-
--Santiago Verdu
-
--Brandon Twede
-
--William Keele
-
--Patrick Mock
-
--Jacob Hill
-
--Kevin Lew
+- Tyler Rasmussen
+- Benjamin Carlisle
+- Zuleyka Guzman
+- Santiago Verdu
+- Brandon Twede
+- William Keele
+- Patrick Mock
+- Jacob Hill
+- Kevin Lew
