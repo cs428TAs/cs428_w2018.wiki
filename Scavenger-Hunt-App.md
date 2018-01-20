@@ -14,3 +14,4 @@ Interested Individuals:
 1. Alexander Boswell (a good amount of iOS experience)
 2. Zack Magleby
 3. Emily Menden
+4. Brad Carter
