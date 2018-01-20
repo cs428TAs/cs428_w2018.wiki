@@ -13,6 +13,8 @@ Will Honey
 
 Jordan Nielson
 
+Nathan Shurtz
+
 ## Technology
 
 Note: we are rigid on using the technologies listed below.
