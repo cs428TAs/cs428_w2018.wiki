@@ -4,4 +4,4 @@ I propose the creation of a free coding tutorial for C and C++ similar to the tu
 
 1. Garrett Hoffa
 2. Jordan Nielson
-3. 
+3. Gavin Robertson
