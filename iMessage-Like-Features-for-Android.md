@@ -8,7 +8,7 @@ I second a project for providing a desktop client to be able to send and receive
 4. [Republic Anywhere](https://republicwireless.com/republic-anywhere/) (slightly different - done through a carrier - but similar idea)
 
 ## Interested Individuals
-1. Nathan Shurtz
+1. Nathan Shurtz - votes for merger with [[Slyncy]]
 2. Ji Park
 3. Taetem Simms (I use Join already!)
 
