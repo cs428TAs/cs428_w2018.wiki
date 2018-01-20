@@ -31,3 +31,4 @@ I will update this doc as I hear bot ideas from other classmates. Feel free to e
 7. Clark Sandholtz
 8. Felipe Centeno
 9. Patrick Mock
+10. Trevor Lyman
