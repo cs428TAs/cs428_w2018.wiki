@@ -5,7 +5,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 #### Misc. ideas
 - Something with [swip.js](https://github.com/paulsonnentag/swip/)
 
-## Interested Individuals: 15
+## Interested Individuals: 18
 
 1. Kevin Lew (I had the same idea but I am tagging myself on this page instead of making another wiki page)
 2. Michael Pratt
@@ -24,6 +24,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 15. Emily Menden
 16. Rachael Young
 17. Brad Carter
+18. Trevor Lyman
 
 ## Similar things that already exist (for reference):
 1. JackBox Games
