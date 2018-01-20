@@ -35,7 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Slyncy]] | 5
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 4
 13  | [[Journal App]] | 7
-14  | [[Budget projection web app]] | 4
+14  | [[Budget projection web app]] | 5
 15  | [[Instagram Clone – A new kind of social media]] | 2
 16  | [[Web Browser Synthesizer]] | 1
 17  | [[JackBox Like Games via android phones]]  | 14
