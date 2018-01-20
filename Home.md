@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[iMessage Like Features for Android]] | 4
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 4
-8   | [[VR Physics Sandbox Game]]             | 7
+8   | [[VR Physics Sandbox Game]]             | 8
 9   | [[AR Scavenger Hunt iOS App]]       | 2
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 6
