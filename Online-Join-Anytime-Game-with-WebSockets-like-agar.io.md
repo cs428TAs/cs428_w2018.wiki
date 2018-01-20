@@ -7,6 +7,7 @@ I'm thinking keeping it many-player may be good for matches, but maybe 2-player 
  - Alyssa Haroldsen
  - Jacob Hill
  - Gabriel Zapata
+ - Brandon der Blätter
 
 ## Ideas for the game
  - A graphical top-down game like agar.io
