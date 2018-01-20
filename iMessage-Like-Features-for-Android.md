@@ -11,3 +11,5 @@ I second a project for providing a desktop client to be able to send and receive
 1. Nathan Shurtz
 2. Ji Park
 3. Taetem Simms (I use Join already!)
+
+## Proposal similar to: [[Slyncy]] - perhaps these should be merged?
