@@ -1,6 +1,6 @@
 # Online Join-Anytime Battle Game
 
-If you've ever played [agar.io](agar.io), I'm imagining a similar sort of workflow.
+If you've ever played [agar.io](http://agar.io), I'm imagining a similar sort of workflow.
 I'm thinking keeping it many-player may be good for matches, but maybe 2-player could be fun.
 
 ## Interested Individuals
