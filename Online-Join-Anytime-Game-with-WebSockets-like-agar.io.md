@@ -5,6 +5,7 @@ I'm thinking keeping it many-player may be good for matches, but maybe 2-player 
 
 ## Interested Individuals
  - Alyssa Haroldsen
+ - Jacob Hill
 
 ## Ideas for the game
  - A graphical top-down game like agar.io
