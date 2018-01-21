@@ -45,7 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Top Down Shooter]] | 11
 22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
 23  | [[Super Smash Bros. Repo Website]] | 1
-24  | [[Web Small Slide Scrolling Game]] | 0
+24  | [[Web Small Slide Scrolling Game]] | 1
 
 Notes
 
