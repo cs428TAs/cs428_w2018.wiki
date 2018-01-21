@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Budget projection web app]] | 8
 15  | [[Instagram Clone – A new kind of social media]] | 4
 16  | [[Web Browser Synthesizer]] | 1
-17  | [[JackBox Like Games via android phones]]  | 18
+17  | [[JackBox Like Games via android phones]]  | 19
 18  | [[Language learning app]]  | 5
 19  | [[A Friendly Book Recommendation Application ]] | 4
 20  | [[Game Show Gamepack]] | 3
