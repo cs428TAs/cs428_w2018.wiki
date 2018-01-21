@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[A Friendly Book Recommendation Application ]] | 3
 20  | [[Game Show Gamepack]] | 3
 21  | [[Top Down Shooter]] | 10
-22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 4
+22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
 
 Notes
 
