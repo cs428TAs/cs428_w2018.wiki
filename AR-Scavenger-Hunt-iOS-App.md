@@ -6,3 +6,4 @@ Alexander Boswell
 Interested Individuals:
 1. Alexander Boswell
 2. Zack Magleby
+3. Becca Redd
