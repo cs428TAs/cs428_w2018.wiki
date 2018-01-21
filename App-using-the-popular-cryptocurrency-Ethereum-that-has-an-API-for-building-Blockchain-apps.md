@@ -10,3 +10,4 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 2. Santiago Verdu
 3. Skyler Smith
 4. Dan Mercer
+5. Danny Allen
