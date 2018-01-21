@@ -4,6 +4,7 @@ Haven't yet decided on a scripting language, but the site will be (slightly) dyn
 
 ### Pros
 * Get some actual web development experience
+* Not nearly as ambitious as some of these other projects
 * Play video games for your billable hours
 * Stop being a scrub 
 
