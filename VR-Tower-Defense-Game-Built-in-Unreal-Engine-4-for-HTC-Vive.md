@@ -19,3 +19,4 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 6. William Keele
 7. Kevin Lew
 8. Brandon der Blätter
+9. Jooyoung Jeong
