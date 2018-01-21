@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Joseph's Proposal Example]]           | 1
 7   | [[Scavenger Hunt App]]                            | 4
 8   | [[VR Physics Sandbox Game]]             | 8
-9   | [[AR Scavenger Hunt iOS App]]       | 3
+9   | [[AR Scavenger Hunt iOS App]]       | 4
 10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
 11  | [[Slyncy]] | 6
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
