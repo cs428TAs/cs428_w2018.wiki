@@ -10,7 +10,7 @@ Haven't yet decided on a scripting language, but the site will be (slightly) dyn
 ### Cons
 * People might call you a nerd (but you're in CS so that already happens)
 
-## People who don't main Kirby 
+## People who don't use Kirby 
 _*sign up here_
 1. Jarett Iverson
 2. Masahiro Sakurai
