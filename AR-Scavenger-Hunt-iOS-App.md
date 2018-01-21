@@ -7,3 +7,4 @@ Interested Individuals:
 1. Alexander Boswell
 2. Zack Magleby
 3. Becca Redd
+4. Cannon Collins
