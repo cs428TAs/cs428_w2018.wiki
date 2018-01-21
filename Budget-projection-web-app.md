@@ -19,3 +19,4 @@ There are several free online solutions for _tracking_ your finances (looking at
  - Austin Gardner
  - Matt Pope
  - Cannon Collins
+ - Lily Carlson
