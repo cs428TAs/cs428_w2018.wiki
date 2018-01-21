@@ -8,6 +8,7 @@ I'm thinking keeping it many-player may be good for matches, but maybe 2-player 
  - Jacob Hill
  - Gabriel Zapata
  - Brandon der Blätter
+ - Danny Allen
 
 ## Ideas for the game
  - A graphical top-down game like agar.io
