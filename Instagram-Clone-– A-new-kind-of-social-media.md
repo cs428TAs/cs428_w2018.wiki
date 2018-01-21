@@ -32,3 +32,4 @@ Technologies to be used:
 
 - Will Honey Santiago Verdu
 - Becca Redd
+- Lily Carlson
