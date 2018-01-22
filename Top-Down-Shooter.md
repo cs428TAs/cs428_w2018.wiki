@@ -26,3 +26,9 @@ We would likely use Unity, or other modern industry tools such as Unreal Engine,
 ## Final Members
 
 - Will Honey (will @ honey.sh)
+- Ben Marker (magicmarker45@hotmail.com)
+- Zuleyka Guzman
+- Ben Carlisle
+- Conrad Nelson
+- Brandon
+- Tyler
