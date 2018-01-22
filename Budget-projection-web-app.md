@@ -29,7 +29,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 ---------- New List ----------
 1.
 2. Cannon Collins
-3.
+3. James Wheatley
 4.
 5.
 6.
