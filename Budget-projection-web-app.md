@@ -26,7 +26,7 @@ There are several free online solutions for _tracking_ your finances (looking at
  - Kaden Barlow
  - Alyssa Haroldsen
 
----------- New List ----------
+## ---------- New List ----------
 1.
 2. Cannon Collins
 3. James Wheatley
