@@ -4,6 +4,11 @@ If you've ever played [agar.io](http://agar.io), I'm imagining a similar sort of
 I'm thinking keeping it many-player may be good for matches, but maybe 2-player could be fun.
 
 ## Joined Individuals
+ - Alyssa Haroldsen
+ - Jarett Iverson
+ - William Jones
+ - Logan Christensen
+ - Jacob Hill
 
 ## Ideas for the game
  - A graphical top-down game like agar.io
