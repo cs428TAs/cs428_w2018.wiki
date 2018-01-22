@@ -8,11 +8,14 @@ There are lots of possibilities here and I am really flexible. I would prefer to
 
 Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  https://www.commonsensemedia.org/developers/api
 
-## Interested Individuals
+## Development Team
 
 1. Lily Carlson
 2. Emily Menden
-3. Gabriel Zapata
-4. Cannon Collins
-5. Jordan Nielson
-6. Michael Gardanier
+3. Michael Gardanier
+4. Taetem Simms (Gthub: taetem)
+5. Alex Boswell (GitHub: @Alexanderboswell)
+6. Becca Redd
+7. Trevor Howell
+8. Rachael Young
+
