@@ -5,7 +5,7 @@ One of the games we have in mind is Fishbowl. It's a game similar to taboo and c
 #### Misc. ideas
 - Something with [swip.js](https://github.com/paulsonnentag/swip/)
 
-## Interested Individuals: 22
+## Interested Individuals: 23
 
 1. Kevin Lew (I had the same idea but I am tagging myself on this page instead of making another wiki page)
 2. Michael Pratt
