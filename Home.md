@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
 13  | [[Journal App]] | 11
 14  | [[Budget projection web app]] | 8
-15  | [[Instagram Clone – A new kind of social media]] | 4
+15  | [[Instagram Clone – A new kind of social media]] | 5
 16  | [[Web Browser Synthesizer]] | 1
 17  | [[JackBox Like Games via android phones]]  | 19
 18  | [[Language learning app]]  | 5
