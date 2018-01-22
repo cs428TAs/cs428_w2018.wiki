@@ -13,3 +13,4 @@ The idea is to take this [game](https://hermann.is/gravity/), make it 3D, and th
 7. Tanner Yorgason
 8. Brandon der Blätter
 9. Jooyoung Jeong
+10. Alyssa Haroldsen
