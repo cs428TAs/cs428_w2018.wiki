@@ -37,7 +37,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Language learning app]]  | 6
 14  | [[A Friendly Book Recommendation Application ]] | 6
 15  | [[Top Down Shooter]] | 12
-16  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
+16  | [[Online Join Anytime Game with WebSockets like agar.io]] | 6
 
 
 Notes
