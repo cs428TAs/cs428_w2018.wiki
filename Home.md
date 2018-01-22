@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[VR Physics Sandbox Game]]             | 10
 7   | [[Slyncy]] | 6
 8   | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
-9   | [[Journal App]] | 11
+9   | [[Journal App]] | 12
 10  | [[Budget projection web app]] | 9
 11  | [[Instagram Clone – A new kind of social media]] | 7
 12  | [[JackBox Like Games via android phones]]  | 22
