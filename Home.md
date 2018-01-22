@@ -46,7 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
 23  | [[Super Smash Bros. Repo Website]] | 2
 24  | [[Web Small Slide Scrolling Game]] | 1
-25  | [[Generating Smart Grocery Lists or Meal Planning App]] | 1
+25  | [[Generating Smart Grocery Lists or Meal Planning App]] | 2 
 
 Notes
 
