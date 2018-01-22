@@ -24,29 +24,22 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Mobile Device Laser Tag]]                       | 5
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 11
-3   | [[C or  C plus plus   tutorial website similar to Code Academy for Python]] | 3
-4   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 9
-5   | [[iMessage Like Features for Android]] | 7
-6   | [[Joseph's Proposal Example]]           | 1
-7   | [[Scavenger Hunt App]]                            | 5
-8   | [[VR Physics Sandbox Game]]             | 9
-9   | [[AR Scavenger Hunt iOS App]]       | 4
-10  | [[Tool to analyze changes in code metrics in a git repository]] | 3
-11  | [[Slyncy]] | 6
-12  | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
-13  | [[Journal App]] | 11
-14  | [[Budget projection web app]] | 9
-15  | [[Instagram Clone – A new kind of social media]] | 7
-16  | [[Web Browser Synthesizer]] | 1
-17  | [[JackBox Like Games via android phones]]  | 21
-18  | [[Language learning app]]  | 5
-19  | [[A Friendly Book Recommendation Application ]] | 5
-20  | [[Game Show Gamepack]] | 3
-21  | [[Top Down Shooter]] | 11
-22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
-23  | [[Super Smash Bros. Repo Website]] | 2
-24  | [[Web Small Slide Scrolling Game]] | 1
-25  | [[Generating Smart Grocery Lists or Meal Planning App]] | 2 
+3   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 9
+4   | [[iMessage Like Features for Android]] | 7
+5   | [[Scavenger Hunt App]]                            | 5
+6   | [[VR Physics Sandbox Game]]             | 9
+7   | [[AR Scavenger Hunt iOS App]]       | 4
+8   | [[Slyncy]] | 6
+9   | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
+10  | [[Journal App]] | 11
+11  | [[Budget projection web app]] | 9
+12  | [[Instagram Clone – A new kind of social media]] | 7
+13  | [[JackBox Like Games via android phones]]  | 21
+14  | [[Language learning app]]  | 5
+15  | [[A Friendly Book Recommendation Application ]] | 5
+16  | [[Top Down Shooter]] | 11
+17  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
+
 
 Notes
 
