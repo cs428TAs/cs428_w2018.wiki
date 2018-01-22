@@ -9,13 +9,14 @@ There are lots of possibilities here and I am really flexible. I would prefer to
 Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  https://www.commonsensemedia.org/developers/api
 
 ## Development Team
-
-1. Lily Carlson (Github: lily514)
-2. Emily Menden (Github: emenden)
-3. Michael Gardanier
-4. Taetem Simms (Github: taetem)
-5. Alex Boswell (GitHub: @alexanderboswell)
-6. Becca Redd
-7. Trevor Howell
-8. Rachael Young
+Name | GitHub | Email
+:----: | :----: | :----:
+Lily Carlson | lily514 |
+Emily Menden | emenden |
+Michael Gardanier |  |
+Taetem Simms | taetem |
+Alex Boswell | @alexanderboswell |
+Becca Redd | |
+Trevor Howell | Master-Owl | tkhowell95@gmail.com
+Rachael Young |  |
 
