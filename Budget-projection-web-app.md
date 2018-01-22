@@ -25,3 +25,13 @@ There are several free online solutions for _tracking_ your finances (looking at
  - Dylan Moh
  - Kaden Barlow
  - Alyssa Haroldsen
+
+---------- New List ----------
+1.
+2. Cannon Collins
+3.
+4.
+5.
+6.
+7.
+8.
