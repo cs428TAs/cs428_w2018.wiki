@@ -35,3 +35,4 @@ There are several free online solutions for _tracking_ your finances (looking at
 |James Wheatley|  |  |
 |Jordan Nielson |  |  |
 |Gavin Robertson |  |  | 
+|Garrett Hoffa | garretthoffa | hoffa@cs.byu.edu
