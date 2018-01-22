@@ -11,7 +11,8 @@ App functionality would be as follows:
 Additional features could include GPS tracking of opponents or a real-time leaderboard to increase competitive nature of game.
 
 Interested Individuals:
-1. Alexander Boswell (a good amount of iOS experience)
-2. Zack Magleby
-3. Emily Menden
-4. Brad Carter
+1. Brandon Twede (creator)
+2. Alexander Boswell (a good amount of iOS experience)
+3. Zack Magleby
+4. Emily Menden
+5. Brad Carter
