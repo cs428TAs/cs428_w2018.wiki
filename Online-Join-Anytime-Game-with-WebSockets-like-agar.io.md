@@ -3,13 +3,7 @@
 If you've ever played [agar.io](http://agar.io), I'm imagining a similar sort of workflow.
 I'm thinking keeping it many-player may be good for matches, but maybe 2-player could be fun.
 
-## Interested Individuals
- - Alyssa Haroldsen
- - Jacob Hill
- - Gabriel Zapata
- - Brandon der Blätter
- - Danny Allen
- - Kalan Hunter
+## Joined Individuals
 
 ## Ideas for the game
  - A graphical top-down game like agar.io
