@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Web Browser Synthesizer]] | 1
 17  | [[JackBox Like Games via android phones]]  | 20
 18  | [[Language learning app]]  | 5
-19  | [[A Friendly Book Recommendation Application ]] | 4
+19  | [[A Friendly Book Recommendation Application ]] | 5
 20  | [[Game Show Gamepack]] | 3
 21  | [[Top Down Shooter]] | 11
 22  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
