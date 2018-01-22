@@ -26,4 +26,4 @@ Additional features may be especially helpful for those facing mood disorders or
 8. Logan Christensen
 9. Rachael Young
 10. Matt Pope
-11. James
+11. James Wheatley
