@@ -24,3 +24,4 @@ There are several free online solutions for _tracking_ your finances (looking at
  - James Wheatley
  - Dylan Moh
  - Kaden Barlow
+ - Alyssa Haroldsen
