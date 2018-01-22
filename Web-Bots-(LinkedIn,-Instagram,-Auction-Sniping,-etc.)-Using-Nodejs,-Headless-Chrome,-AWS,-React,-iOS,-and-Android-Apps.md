@@ -32,6 +32,7 @@ I will update this doc as I hear bot ideas from other classmates. Feel free to e
 8. Felipe Centeno
 9. Patrick Mock
 10. Trevor Lyman
+11. Tyler Bowers
 
 ## People who think this project is ethically questionable
 
