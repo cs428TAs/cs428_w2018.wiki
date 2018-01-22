@@ -15,7 +15,7 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 2. Zack Magleby
 3. Matheus Pacheco
 4. Nick Dickson
-5. Tanner Yorgason
+5. Tanner Yorgason - final vote
 6. William Keele
 7. Kevin Lew
 8. Brandon der Blätter
