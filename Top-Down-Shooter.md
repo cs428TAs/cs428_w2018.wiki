@@ -22,3 +22,7 @@ We would likely use Unity, or other modern industry tools such as Unreal Engine,
 - Kevin Lew
 - Clark Sandholtz
 - Conrad Nelson
+
+## Final Members
+
+- Will Honey
