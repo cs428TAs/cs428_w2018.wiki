@@ -23,3 +23,7 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 10. Mark Hall
 11. Ben Marker
 12. William Jones
+
+# Committed individuals: 9
+
+1. Brandon der Blätter
