@@ -35,3 +35,4 @@ Technologies to be used:
 - Becca Redd
 - Lily Carlson
 - James Wheatley
+- Dylan Moh
