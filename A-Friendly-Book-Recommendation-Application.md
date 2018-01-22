@@ -6,6 +6,8 @@ Sure, you can see what the bestselling books are on Amazon, or Audible, or even 
 
 There are lots of possibilities here and I am really flexible. I would prefer to build an Android application, but I am open to any platform suggestions and/or idea tweaks.
 
+Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  https://www.commonsensemedia.org/developers/api
+
 ## Interested Individuals
 
 1. Lily Carlson
