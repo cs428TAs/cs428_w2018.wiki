@@ -10,6 +10,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 
 ## Similar services
 [Dollarbird.co](https://dollarbird.co/) - looks like what I'm picturing this app like, but isn't nearly as flexible
+[Mint.com](https://mint.com/) - another similar idea with goals
 
 ## Interested Individuals
  - Gabriel Zapata
