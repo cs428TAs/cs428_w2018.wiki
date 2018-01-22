@@ -27,11 +27,11 @@ There are several free online solutions for _tracking_ your finances (looking at
  - Alyssa Haroldsen
 
 ## ---------- New List ----------
-1.
-2. Cannon Collins
-3. James Wheatley
-4. Jordan Nielson
-5. Gavin Robertson
-6.
-7.
-8.
+
+| Name | Github username | Email |
+|------|-----------------|-------|
+|Gabriel Zapata | gzapata90 | gabriel.zapata.n@gmail.com
+|Cannon Collins |  |  |
+|James Wheatley|  |  |
+|Jordan Nielson |  |  |
+|Gavin Robertson |  |  | 
