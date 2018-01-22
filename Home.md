@@ -28,17 +28,16 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[iMessage Like Features for Android]] | 7
 5   | [[Scavenger Hunt App]]                            | 5
 6   | [[VR Physics Sandbox Game]]             | 9
-7   | [[AR Scavenger Hunt iOS App]]       | 4
-8   | [[Slyncy]] | 6
-9   | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
-10  | [[Journal App]] | 11
-11  | [[Budget projection web app]] | 9
-12  | [[Instagram Clone – A new kind of social media]] | 7
-13  | [[JackBox Like Games via android phones]]  | 21
-14  | [[Language learning app]]  | 5
-15  | [[A Friendly Book Recommendation Application ]] | 5
-16  | [[Top Down Shooter]] | 11
-17  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
+7   | [[Slyncy]] | 6
+8   | [[App using the popular cryptocurrency Ethereum that has an API for building Blockchain apps]] | 5
+9   | [[Journal App]] | 11
+10  | [[Budget projection web app]] | 9
+11  | [[Instagram Clone – A new kind of social media]] | 7
+12  | [[JackBox Like Games via android phones]]  | 21
+13  | [[Language learning app]]  | 5
+14  | [[A Friendly Book Recommendation Application ]] | 5
+15  | [[Top Down Shooter]] | 11
+16  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
 
 
 Notes
