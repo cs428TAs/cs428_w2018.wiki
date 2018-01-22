@@ -27,7 +27,7 @@ We would likely use Unity, or other modern industry tools such as Unreal Engine,
 
 - Will Honey (will @ honey.sh)
 - Ben Marker (magicmarker45@gmail.com)
-- Zuleyka Guzman
+- Zuleyka Guzman (zulguzman1996@gmail.com)
 - Ben Carlisle
 - Conrad Nelson
 - Brandon
