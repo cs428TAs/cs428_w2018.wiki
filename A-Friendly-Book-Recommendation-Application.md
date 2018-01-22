@@ -10,7 +10,7 @@ Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  htt
 
 ## Development Team
 Name | GitHub | Email
-:----: | :----: | :----:
+----: | :----: | :----:
 Lily Carlson | lily514 |
 Emily Menden | emenden |
 Michael Gardanier |  |
