@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Mobile Device Laser Tag]]                       | 5
 2   | [[Web Bots (LinkedIn, Instagram, Auction Sniping, etc.) Using Nodejs, Headless Chrome, AWS, React, iOS, and Android Apps]] | 11
-3   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 10
+3   | [[VR Tower Defense Game Built in Unreal Engine 4 for HTC Vive]] | 11
 4   | [[iMessage Like Features for Android]] | 7
 5   | [[Scavenger Hunt App]]                            | 5
 6   | [[VR Physics Sandbox Game]]             | 10
@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 9   | [[Journal App]] | 12
 10  | [[Budget projection web app]] | 9
 11  | [[Instagram Clone – A new kind of social media]] | 7
-12  | [[JackBox Like Games via android phones]]  | 22
+12  | [[JackBox Like Games via android phones]]  | 23
 13  | [[Language learning app]]  | 5
 14  | [[A Friendly Book Recommendation Application ]] | 5
 15  | [[Top Down Shooter]] | 12
