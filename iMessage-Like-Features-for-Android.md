@@ -13,5 +13,6 @@ I second a project for providing a desktop client to be able to send and receive
 3. Taetem Simms (I use Join already!)
 4. Danny Allen
 5. Tyler Bowers
+6. Kaden Barlow
 
 ## Proposal similar to: [[Slyncy]] - perhaps these should be merged?
