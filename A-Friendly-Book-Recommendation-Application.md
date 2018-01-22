@@ -12,7 +12,7 @@ Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  htt
 
 1. Lily Carlson
 2. Emily Menden
-3. Michael Gardanier
+3. Michael Gardanier (Github: mgardanier)
 4. Taetem Simms (Gthub: taetem)
 5. Alex Boswell (GitHub: @Alexanderboswell)
 6. Becca Redd
