@@ -30,5 +30,5 @@ We would likely use Unity, or other modern industry tools such as Unreal Engine,
 - Zuleyka Guzman (zulguzman1996@gmail.com)
 - Ben Carlisle
 - Conrad Nelson
-- Brandon
+- Brandon Twede (twede.brandon@gmail.com)
 - Tyler
