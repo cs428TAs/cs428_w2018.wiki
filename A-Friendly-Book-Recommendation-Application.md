@@ -14,7 +14,7 @@ Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  htt
 2. Emily Menden (Github: emenden)
 3. Michael Gardanier
 4. Taetem Simms (Github: taetem)
-5. Alex Boswell (GitHub: @Alexanderboswell)
+5. Alex Boswell (GitHub: @alexanderboswell)
 6. Becca Redd
 7. Trevor Howell
 8. Rachael Young
