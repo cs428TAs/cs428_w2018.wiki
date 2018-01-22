@@ -34,3 +34,4 @@ Technologies to be used:
 - Santiago Verdu
 - Becca Redd
 - Lily Carlson
+- James Wheatley
