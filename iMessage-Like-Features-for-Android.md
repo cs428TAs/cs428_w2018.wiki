@@ -14,5 +14,6 @@ I second a project for providing a desktop client to be able to send and receive
 4. Danny Allen
 5. Tyler Bowers
 6. Kaden Barlow
+7. Kalan Hunter
 
 ## Proposal similar to: [[Slyncy]] - perhaps these should be merged?
