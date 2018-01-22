@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[JackBox Like Games via android phones]]  | 22
 13  | [[Language learning app]]  | 5
 14  | [[A Friendly Book Recommendation Application ]] | 5
-15  | [[Top Down Shooter]] | 11
+15  | [[Top Down Shooter]] | 12
 16  | [[Online Join Anytime Game with WebSockets like agar.io]] | 5
 
 
