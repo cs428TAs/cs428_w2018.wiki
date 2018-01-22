@@ -11,7 +11,7 @@ Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  htt
 ## Development Team
 
 1. Lily Carlson
-2. Emily Menden
+2. Emily Menden (Github: emenden)
 3. Michael Gardanier
 4. Taetem Simms (Github: taetem)
 5. Alex Boswell (GitHub: @Alexanderboswell)
