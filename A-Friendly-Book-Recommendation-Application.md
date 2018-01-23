@@ -16,7 +16,7 @@ Emily Menden | emenden | ee.menden@gmail.com
 Michael Gardanier | mgardanier | mgardanier@gmail.com
 Taetem Simms | taetem |
 Alex Boswell | alexanderboswell | alexanderboswell@gmail.com
-Becca Redd | |
+Becca Redd | bexredd | r.redd94@gmail.com
 Trevor Howell | Master-Owl | tkhowell95@gmail.com
 Rachael Young |  ry98| rleahyoung@msn.com
 
