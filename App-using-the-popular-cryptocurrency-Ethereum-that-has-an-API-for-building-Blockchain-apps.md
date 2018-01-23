@@ -11,3 +11,4 @@ Those in the Ether App group send your email and github username to etherapp@for
 - Patrick Mock (patrickmock15@gmail.com)
 - Trevor Lyman (trevorlyman@outlook.com)
 - Skyler Smith (smithskylera@gmail.com)
+- Danny Allen (dannya951@gmail.com)
