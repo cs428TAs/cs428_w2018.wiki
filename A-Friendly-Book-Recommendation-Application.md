@@ -13,7 +13,7 @@ Name | GitHub | Email
 ---- | :----: | :----:
 Lily Carlson | lily514 |
 Emily Menden | emenden |
-Michael Gardanier |  |
+Michael Gardanier | mgardanier | mgardanier@gmail.com
 Taetem Simms | taetem |
 Alex Boswell | alexanderboswell | alexanderboswell@gmail.com
 Becca Redd | |
