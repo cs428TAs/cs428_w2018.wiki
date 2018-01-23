@@ -4,3 +4,4 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 - Dan Mercer (dev@danmercer.net)
 - Josh Cockrell (joshuakcockrell@gmail.com)
 - Felipe Centeno (ffelixelgato92@gmail.com)
+- Patrick Mock (patrickmock15@gmail.com)
