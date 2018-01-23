@@ -31,7 +31,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 | Name | Github username | Email |
 |------|-----------------|-------|
 |Gabriel Zapata | gzapata90 | gabriel.zapata.n@gmail.com
-|Cannon Collins |  |  |
+|Cannon Collins | cannonjc | cannon.j.collins@gmail.com |
 |James Wheatley|  |  |
 |Jordan Nielson | jnielson94  | jnielson94@gmail.com |
 |Gavin Robertson |  |  | 
