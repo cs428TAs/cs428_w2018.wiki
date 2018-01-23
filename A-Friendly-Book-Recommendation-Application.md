@@ -12,7 +12,7 @@ Common Sense Media and API: https://www.commonsensemedia.org/book-reviews#,  htt
 Name | GitHub | Email
 ---- | :----: | :----:
 Lily Carlson | lily514 |
-Emily Menden | emenden |
+Emily Menden | emenden | ee.menden@gmail.com
 Michael Gardanier | mgardanier | mgardanier@gmail.com
 Taetem Simms | taetem |
 Alex Boswell | alexanderboswell | alexanderboswell@gmail.com
