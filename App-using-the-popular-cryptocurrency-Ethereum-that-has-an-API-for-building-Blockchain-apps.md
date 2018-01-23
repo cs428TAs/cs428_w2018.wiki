@@ -10,3 +10,4 @@ Those in the Ether App group send your email and github username to etherapp@for
 - Felipe Centeno (ffelixelgato92@gmail.com)
 - Patrick Mock (patrickmock15@gmail.com)
 - Trevor Lyman (trevorlyman@outlook.com)
+- Skyler Smith (smithskylera@gmail.com)
