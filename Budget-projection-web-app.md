@@ -34,6 +34,6 @@ There are several free online solutions for _tracking_ your finances (looking at
 |Cannon Collins | cannonjc | cannon.j.collins@gmail.com |
 |James Wheatley|  |  |
 |Jordan Nielson | jnielson94  | jnielson94@gmail.com |
-|Gavin Robertson |  |  | 
+|Gavin Robertson | rgavinc | gavinrob92@gmail.com  | 
 |Garrett Hoffa | garretthoffa | hoffa@cs.byu.edu
 |Dylan Moh | dylanmoh | dylanmoh94@gmail.com
