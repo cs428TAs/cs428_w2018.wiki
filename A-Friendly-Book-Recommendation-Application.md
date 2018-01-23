@@ -15,7 +15,7 @@ Lily Carlson | lily514 |
 Emily Menden | emenden |
 Michael Gardanier |  |
 Taetem Simms | taetem |
-Alex Boswell | @alexanderboswell |
+Alex Boswell | alexanderboswell | alexanderboswell@gmail.com
 Becca Redd | |
 Trevor Howell | Master-Owl | tkhowell95@gmail.com
 Rachael Young |  ry98| rleahyoung@msn.com
