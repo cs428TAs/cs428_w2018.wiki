@@ -5,6 +5,7 @@
 This wiki hosts our Kickstarter. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 ## Final Projects
+[Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
 
 ## Proposed Projects
 
