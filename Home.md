@@ -6,7 +6,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ## Final Projects
 [Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
-those in the Ether App group send your email to etherapp@forward.cat for the slack invite and to be added to the github repository. 
+those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
 
 ## Proposed Projects
 
