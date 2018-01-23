@@ -3,7 +3,7 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 ## Team members
 
 [Ethereum App ](https://github.com/austingardner/cryptoapp-cs428) This is the link to the repository.
-Those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
+Those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. If you are seeing this and previously posted your email I probably sent you the slack invite but may not have your github username. 
 
 - Dan Mercer (dev@danmercer.net)
 - Josh Cockrell (joshuakcockrell@gmail.com)
