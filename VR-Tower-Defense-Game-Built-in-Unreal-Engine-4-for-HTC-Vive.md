@@ -27,3 +27,4 @@ DEMIGOD is a video game built for Virtual Reality from the ground up. Step into 
 # Committed individuals: 9
 
 1. Brandon der Blätter
+2. Matheus Pacheco
