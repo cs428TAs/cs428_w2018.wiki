@@ -32,7 +32,7 @@ There are several free online solutions for _tracking_ your finances (looking at
 |------|-----------------|-------|
 |Gabriel Zapata | gzapata90 | gabriel.zapata.n@gmail.com
 |Cannon Collins | cannonjc | cannon.j.collins@gmail.com |
-|James Wheatley|  |  |
+|James Wheatley|  | jcwheatley | jcwheatley1@gmail.com
 |Jordan Nielson | jnielson94  | jnielson94@gmail.com |
 |Gavin Robertson | rgavinc | gavinrob92@gmail.com  | 
 |Garrett Hoffa | garretthoffa | hoffa@cs.byu.edu
