@@ -12,3 +12,4 @@ Those in the Ether App group send your email and github username to etherapp@for
 - Trevor Lyman (trevorlyman@outlook.com)
 - Skyler Smith (smithskylera@gmail.com)
 - Danny Allen (dannya951@gmail.com)
+- Santiago Verdu (santiagoverdu01@gmail.com)
