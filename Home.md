@@ -7,6 +7,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 ## Final Projects
 [Budget Projection App](https://github.com/gzapata90/budgetProjectionApp/wiki)
 
+[Party Games (Jackbox Like Games)](https://github.com/JakeMoney/partyGames/wiki)
+
 [Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
 those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
 
