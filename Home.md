@@ -5,6 +5,8 @@
 This wiki hosts our Kickstarter. After the projects have either been "funded" or "dropped," this site will hold the links to each project's Github page.
 
 ## Final Projects
+[Budget Projection App](https://github.com/gzapata90/budgetProjectionApp/wiki)
+
 [Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
 those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
 
