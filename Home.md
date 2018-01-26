@@ -12,6 +12,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 [Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
 those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
 
+[Book Recommendation App](https://github.com/lily514/book-app-428)
+
 ## Proposed Projects
 
 ### Instructions
