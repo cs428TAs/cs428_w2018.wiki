@@ -4,6 +4,7 @@ This app would be made with Solidarity, Ethereum's language that has elements of
 
 ## Team members
 
+- Austin Gardner
 - Dan Mercer (dev@danmercer.net)
 - Josh Cockrell (joshuakcockrell@gmail.com)
 - Felipe Centeno (ffelixelgato92@gmail.com)
