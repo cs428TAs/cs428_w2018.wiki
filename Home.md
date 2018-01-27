@@ -14,6 +14,8 @@ those in the Ether App group send your email and github username to etherapp@for
 
 [Book Recommendation App](https://github.com/lily514/book-app-428)
 
+[slyncy](https://github.com/clarksandholtz/slynktop/wiki/slyncy)
+
 ## Proposed Projects
 
 ### Instructions
