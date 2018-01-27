@@ -9,8 +9,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 [Party Games (Jackbox Like Games)](https://github.com/JakeMoney/partyGames/wiki)
 
-[Ethereum App ](https://github.com/austingardner/cryptoapp-cs428)
-those in the Ether App group send your email and github username to etherapp@forward.cat for the slack invite and to be added to the github repository. 
+[Ethereum App ](https://github.com/austingardner/cryptoapp-cs428) ([List of team members here](App-using-the-popular-cryptocurrency-Ethereum-that-has-an-API-for-building-Blockchain-apps))
 
 [Book Recommendation App](https://github.com/lily514/book-app-428)
 
