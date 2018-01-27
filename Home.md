@@ -16,6 +16,8 @@ those in the Ether App group send your email and github username to etherapp@for
 
 [slyncy](https://github.com/clarksandholtz/slynktop/wiki/slyncy) If you need access and do not have it, please email your GitHub username to support@get-slyncy.com
 
+[Top Down Shooter](https://github.com/bmarker6/cs428-top-down-shooter/wiki)
+
 ## Proposed Projects
 
 ### Instructions
