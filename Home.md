@@ -18,6 +18,8 @@ those in the Ether App group send your email and github username to etherapp@for
 
 [Top Down Shooter](https://github.com/bmarker6/cs428-top-down-shooter/wiki)
 
+[galxy.io](https://github.com/kupiakos/galxy.io/wiki) (Formerly "Online Join Anytime Game with WebSockets like agar.io")
+
 ## Proposed Projects
 
 ### Instructions
