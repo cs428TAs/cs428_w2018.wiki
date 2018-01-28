@@ -1,3 +1,5 @@
+[Project wiki](https://github.com/Mahallon/DemiGod/wiki)
+
 Project Overview on [Artella](https://www.artella.com/#/project/b1a2c618-f219-4530-bb40-815d0a44aaae) and here is some concept art below. As you can see from the concept are the theme is Greek mythology. The main ideas for mechanics are already mostly flushed out but are subject to change due to time constraints. In order to finish on time experience with UE4 would be nice.
 
 Virtual Reality twist on a tower defense game. Fully interactive desperation on a deific scale. Prepare to hop in and fight like Hell.
