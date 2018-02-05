@@ -9,7 +9,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 [Party Games (Jackbox Like Games)](https://github.com/JakeMoney/partyGames/wiki)
 
-[Ethereum App ](https://github.com/austingardner/cryptoapp-cs428) ([List of team members here](App-using-the-popular-cryptocurrency-Ethereum-that-has-an-API-for-building-Blockchain-apps))
+[Ethereum App ](https://github.com/austingardner/cryptoapp-cs428/wiki) ([List of team members here](App-using-the-popular-cryptocurrency-Ethereum-that-has-an-API-for-building-Blockchain-apps))
 
 [Book Recommendation App](https://github.com/lily514/book-app-428)
 
