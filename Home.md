@@ -19,6 +19,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 [galxy.io](https://github.com/kupiakos/galxy.io/wiki) (Formerly "Online Join Anytime Game with WebSockets like agar.io")
 
+
+[DemiGod](https://github.com/Mahallon/DemiGod/wiki) This is a private repository and the TA has an invitation to collaborate already 
 ## Proposed Projects
 
 ### Instructions
