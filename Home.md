@@ -13,7 +13,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 [Book Recommendation App](https://github.com/lily514/book-app-428)
 
-[slyncy](https://github.com/clarksandholtz/slynktop/wiki/slyncy) If you need access and do not have it, please email your GitHub username to support@get-slyncy.com
+[slyncy](https://github.com/clarksandholtz/slynktop/wiki) If you need access and do not have it, please email your GitHub username to support@get-slyncy.com
 
 [Top Down Shooter](https://github.com/bmarker6/cs428-top-down-shooter/wiki)
 
